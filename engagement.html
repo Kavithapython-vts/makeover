@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Engagement Makeup - Hema Makeover</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #000;
+    }
+
+    .page-wrapper {
+      max-width: 900px;
+      margin: 0 auto;
+      background-color: #c4826c;
+    }
+
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 30px;
+      background-color: #5e2d27;
+      color: white;
+    }
+
+    .logo {
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    .logo span {
+      font-weight: normal;
+    }
+
+    .navbar a {
+      color: white;
+      text-decoration: none;
+      margin: 0 10px;
+      font-size: 14px;
+    }
+
+    .search-box {
+      padding: 3px 5px;
+      border-radius: 5px;
+      border: none;
+      background-color: #c9a69d;
+      color: white;
+    }
+
+    .breadcrumb {
+      font-size: 13px;
+      padding: 10px 30px;
+      color: white;
+    }
+
+    .gallery {
+      padding: 20px 30px;
+    }
+
+    .gallery-row {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 20px;
+    }
+
+    .gallery-row img {
+      width: 30%;
+      border-radius: 5px;
+      height: 220px;
+      object-fit: cover;
+      transition: transform 0.3s ease;
+    }
+
+    .gallery-row img:hover {
+      transform: scale(1.1);
+      z-index: 2;
+    }
+
+    .book-button {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .book-button button {
+      padding: 8px 20px;
+      background: #9d1a53;
+      color: white;
+      border: none;
+      border-radius: 15px;
+      cursor: pointer;
+      font-size: 13px;
+    }
+    .popup {
+      position: absolute;
+      top: 42px; /* distance below the header */
+      right: 140px; /* adjust to align below Service link */
+      background-color: #5e2f28;
+      padding: 10px 0;
+      border-radius: 8px;
+      z-index: 1000;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.4);
+    }
+
+    .popup ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+.popup li {
+  padding: 6px 14px;
+  font-size: 12px;
+  text-align: left;
+}
+
+.popup li a {
+  color: white;
+  text-decoration: none;
+  display: block;
+}
+
+.popup li:hover {
+  background-color: #844a3a;
+}
+
+.hidden {
+  display: none;
+}
+
+    .footer {
+      background-color: #000;
+      color: white;
+      padding: 30px;
+      font-size: 13px;
+    }
+
+    .footer-columns {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 20px;
+    }
+
+    .footer .column h4 {
+      margin-bottom: 10px;
+      font-size: 14px;
+    }
+
+    .footer .column p {
+      margin: 4px 0;
+    }
+
+    .socials {
+      text-align: center;
+    }
+
+    .icons img {
+      width: 18px;
+      margin: 0 5px;
+    }
+    a{
+        text-decoration: none;
+        color:white;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="page-wrapper">
+    <!-- Header -->
+    <header class="header">
+      <div class="logo"><i>H</i>ema <span><i>M</i>akeover</span></div>
+      <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="#" id="service-link">Service</a>
+        <a href="contact.html">Contact</a>
+        <input type="text" placeholder="Search" class="search-box">
+      </nav>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">Home / Service / Engagement Makeup</div>
+
+    <!-- Gallery Section -->
+    <section class="gallery">
+      <div class="gallery-row">
+        <img src="images.html/e1.jpg" alt="Engagement 1">
+        <img src="images.html/e4.jpg" alt="Engagement 2">
+        <img src="images.html/e2.jpg" alt="Engagement 3">
+      </div>
+      <div class="gallery-row">
+        <img src="images.html/e5.jpg" alt="Engagement 4">
+        <img src="images.html/e3.jpg" alt="Engagement 5">
+        <img src="images.html/e6.jpg" alt="Engagement 6">
+      </div>
+      <div class="book-button">
+        <button><a href="booking.html">Book Now</a></button>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-columns">
+        <div class="column">
+          <h4>Quick Links</h4>
+          <p>Contact Us</p>
+          <p>FAQ’s</p>
+          <p>Privacy Policy</p>
+        </div>
+        <div class="column">
+          <h4>Service</h4>
+          <p>Engagement Makeup</p>
+          <p>Bridal Makeup</p>
+          <p>Party Makeup</p>
+        </div>
+        <div class="column">
+          <h4>Explore</h4>
+          <p>About Us</p>
+          <p>Gallery</p>
+        </div>
+        <div class="column">
+          <h4>Get in Touch with us</h4>
+          <p>Reach us:</p>
+          <p>support@hemamakeover.com</p>
+        </div>
+      </div>
+      <div class="socials">
+        <p>Connect With Us</p>
+        <div class="icons">
+          <img src="images/fb.png" alt="Facebook">
+          <img src="images/insta.png" alt="Instagram">
+          <img src="images/youtube.png" alt="YouTube">
+        </div>
+      </div>
+    </footer>
+  </div>
+    <!-- Service Popup -->
+    <div id="service-popup" class="popup hidden">
+  <ul>
+    <li><a href="allpackages.html">All Packages</a></li>
+    <li><a href="bridal.html">Bridal Makeup</a></li>
+    <li><a href="engagement.html">Engagement Makeup</a></li>
+    <li><a href="party.html">Party Makeup</a></li>
+  </ul>
+</div>
+  </div>
+  <script>
+  const serviceLink = document.getElementById('service-link');
+  const popup = document.getElementById('service-popup');
+
+  serviceLink.addEventListener('click', function (e) {
+    e.preventDefault();
+    popup.classList.toggle('hidden');
+  });
+
+  // Hide popup if user clicks outside of it
+  window.addEventListener('click', function (e) {
+    if (!popup.contains(e.target) && e.target !== serviceLink) {
+      popup.classList.add('hidden');
+    }
+  });
+</script>
+</body>
+</html>

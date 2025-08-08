@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hema Makeover</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background-color: black;
+      display: flex;
+      justify-content: center;
+    }
+
+    .container {
+      width: 580px;
+      background-color: #b6745f;
+    }
+
+    .header {
+      background-color: #5a2c2c;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 8px 12px;
+    }
+
+    .header .logo {
+      font-weight: bold;
+      font-size: 18px;
+    }
+
+    .header .logo span {
+      color: #00e4ff;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 10px;
+      font-size: 13px;
+    }
+
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+    }
+
+    .search-box input {
+      padding: 3px 6px;
+      font-size: 12px;
+      border: none;
+      border-radius: 4px;
+    }
+    .popup {
+      position: absolute;
+      top: 42px; /* distance below the header */
+      right: 140px; /* adjust to align below Service link */
+      background-color: #5e2f28;
+      padding: 10px 0;
+      border-radius: 8px;
+      z-index: 1000;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.4);
+    }
+
+    .popup ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+.popup li {
+  padding: 6px 14px;
+  font-size: 12px;
+  text-align: left;
+}
+
+.popup li a {
+  color: white;
+  text-decoration: none;
+  display: block;
+}
+
+.popup li:hover {
+  background-color: #844a3a;
+}
+
+.hidden {
+  display: none;
+}
+    .about-image {
+      width:100%;
+      height:35vh;
+      display: block;
+    }
+
+    .about-top-section {
+      background-color: #b6745f;
+      text-align: center;
+      padding: 15px 20px 10px;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    .about-top-section h3 {
+      font-size: 16px;
+      color: black;
+      margin-bottom: 5px;
+    }
+
+    .about-top-section h4 {
+      font-size: 14px;
+      color:black;
+      margin-bottom: 10px;
+    }
+
+    .about-top-section p {
+      font-size: 13px;
+      color: white;
+      text-align: justify;
+      line-height: 1.5;
+    }
+
+    .footer {
+      background-color: black;
+      color: white;
+      padding: 30px 20px 10px;
+      font-family: 'Segoe UI', sans-serif;
+      font-size: 13px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+      margin-bottom: 25px;
+    }
+
+    .footer h4 {
+      font-size: 14px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .footer a {
+      color: white;
+      text-decoration: none;
+      display: block;
+      margin-bottom: 6px;
+      font-size: 13px;
+    }
+
+    .footer a:hover {
+      text-decoration: underline;
+    }
+
+    .footer .social-section {
+      text-align: center;
+      margin-top: 10px;
+    }
+
+    .footer .social-section h4 {
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+
+    .footer .social-icons a {
+      display: inline-block;
+      margin: 0 8px;
+    }
+
+    .footer .social-icons img {
+      width: 22px;
+      height: 22px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <div class="header">
+      <div class="logo"><span>H</span>ema <span>M</span>akeover</div>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="#" id="service-link">Service</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="search-box">
+        <input type="text" placeholder="Search">
+      </div>
+    </div>
+
+    <!-- Top image -->
+    <img src="images.html/eye.jpeg" alt="Eye Makeup" class="about-image">
+
+    <!-- About Section -->
+    <div class="about-top-section">
+      <h3>Best bridal makeup artist in Chennai</h3>
+      <h4>Wedding makeup artist in Chennai</h4>
+      <p>
+        Hema was born & brought up in Chennai, has done a degree in IT engineering from Madras University. 
+        She recognized her passion for makeup in 2012. She always planned for weddings during her college life.
+        While working for IT industry, she learned how faces think and feel on makeup. Her journey to makeup
+        started when she had makeover freely experienced in this industry. That transformation then was brought
+        after work her day old handiwork in short term, evolved her fascination. She was keen to be the top Bridal
+        Makeup Artist in Chennai and Makeup Educator. Zest soon brought her up the top as a bridal makeup artist
+        and makeup educator.
+      </p>
+    </div>
+
+    <!-- Second image -->
+    <img src="images.html/19.jpg" alt="Bridal Eye Makeup" class="about-image">
+
+    <!-- Paragraph -->
+    <div class="about-top-section">
+      <p>
+        From working in ATOS to owning her Makeup Studio, Hema has been dabbed keeping in mind the needs and
+        demands of bridal makeup artists. She believes in quality work and spends professionally with her work.
+        Over the years of self study and practice she has come across the high-end global bridal makeup and
+        trends. Her creativity, quality in lash and crafty her makeup choices help her own mindful tone and create
+        dramatic looks with some ease and enthusiasm. Her art comes from natural look and more makeover which
+        reflect her to create and visualise the final result.
+      </p>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+      <div class="footer-grid">
+        <div>
+          <h4>Quick Links</h4>
+          <a href="#">Contact Us</a>
+          <a href="#">FAQ s</a>
+          <a href="#">Privacy Policy</a>
+        </div>
+        <div>
+          <h4>Service</h4>
+          <a href="#">Engagement Makeup</a>
+          <a href="#">Bridal Makeup</a>
+          <a href="#">Party Makeup</a>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <a href="#">About Us</a>
+          <a href="#">Gallery</a>
+        </div>
+        <div>
+          <h4>Get in Touch with us</h4>
+          <p>Reach us :</p>
+          <a href="mailto:support@hemamakeover.com">support@hemamakeover.com</a>
+        </div>
+      </div>
+      <div class="social-section">
+        <h4>Connect With Us</h4>
+        <div class="social-icons">
+          <a href="#"><img src="images.html/facebook icon.png" alt="Facebook" width="30px"></a>
+          <a href="#"><img src="images.html/youtube.jpg" alt="YouTube" width="30px"></a>
+          <a href="#"><img src="images.html/instagram.jpeg" alt="Instagram" width="30px"></a>
+        </div>
+      </div>
+    </div>
+    <!-- Service Popup -->
+    <div id="service-popup" class="popup hidden">
+  <ul>
+    <li><a href="allpackages.html">All Packages</a></li>
+    <li><a href="bridal.html">Bridal Makeup</a></li>
+    <li><a href="engagement.html">Engagement Makeup</a></li>
+    <li><a href="party.html">Party Makeup</a></li>
+  </ul>
+</div>
+
+
+  </div>
+  <script>
+  const serviceLink = document.getElementById('service-link');
+  const popup = document.getElementById('service-popup');
+
+  serviceLink.addEventListener('click', function (e) {
+    e.preventDefault();
+    popup.classList.toggle('hidden');
+  });
+
+  // Hide popup if user clicks outside of it
+  window.addEventListener('click', function (e) {
+    if (!popup.contains(e.target) && e.target !== serviceLink) {
+      popup.classList.add('hidden');
+    }
+  });
+</script>
+
+</body>
+</html>

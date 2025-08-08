@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bookings</title>
+  <style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  background-color: black;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  position: relative;
+}
+
+.card {
+  position: relative;
+  width: 400px;
+  height: 250px;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.bg-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.8);
+  display: block;
+}
+
+.tag {
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-color: #9b1c8f;
+  color: white;
+  padding: 5px 20px;
+  font-weight: bold;
+  border-top-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+  z-index: 2;
+}
+
+.button-grid {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  padding: 0 20px;
+  transform: translate(-50%, -50%);
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-gap: 10px;
+  z-index: 2;
+}
+
+.button-grid button {
+  background-color: rgba(70, 0, 90, 0.8);
+  color: white;
+  border: none;
+  padding: 8px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.button-grid button:hover {
+  background-color: #a12fa7;
+}
+a{
+  text-decoration: none;
+  color:white;
+}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <div class="tag">Bookings</div>
+      <img src="images.html/23.jpg" alt="Model" class="bg-img" />
+      <div class="button-grid">
+        <button><a href="submit.html">Bridal</a></button>
+        <button><a href="submit.html">Brids Maid</a></button>
+        <button><a href="submit.html">Party</a></button>
+        <button><a href="submit.html">Engagement</a></button>
+        <button><a href="submit.html">Call Us</a></button>
+        <button><a href="submit.html">>Mail Us</a></button>
+      </div>
+    </div>
+    </div>
+  </div>
+</body>
+</html>

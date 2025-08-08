@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hema Makeover</title>
+  <style>
+     * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background-color: black;
+      display: flex;
+      justify-content: center;
+      padding: 20px 0;
+    }
+
+    .container {
+      width: 580px;
+      background-color: #b6745f;
+    }
+
+    .header {
+      background-color: #5a2c2c;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 8px 12px;
+    }
+
+    .header .logo {
+      font-weight: bold;
+      font-size: 18px;
+    }
+
+    .header .logo span {
+      color: #00e4ff;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 10px;
+      font-size: 13px;
+    }
+
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+    }
+
+    .search-box input {
+      padding: 3px 6px;
+      font-size: 12px;
+      border: none;
+      border-radius: 4px;
+    }
+
+    .top-image img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .title-bar {
+      background-color: #b6745f;
+      text-align: center;
+      padding: 8px 0;
+      font-size: 14px;
+      color: white;
+    }
+
+    .logo-title {
+      font-size: 18px;
+      font-weight: bold;
+      color:white;
+    }
+
+    span {
+      color:#00e4ff;
+    }
+    .popup {
+      position: absolute;
+      top: 42px; /* distance below the header */
+      right: 140px; /* adjust to align below Service link */
+      background-color: #5e2f28;
+      padding: 10px 0;
+      border-radius: 8px;
+      z-index: 1000;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.4);
+    }
+
+    .popup ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+.popup li {
+  padding: 6px 14px;
+  font-size: 12px;
+  text-align: left;
+}
+
+.popup li a {
+  color: white;
+  text-decoration: none;
+  display: block;
+}
+
+.popup li:hover {
+  background-color: #844a3a;
+}
+
+.hidden {
+  display: none;
+}
+
+    .about-section {
+      background-color: #49114d;
+      padding: 20px;
+      color: white;
+      font-size: 13px;
+      line-height: 1.6;
+      text-align: justify;
+    }
+
+    .about-section .heading {
+      font-weight: bold;
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+
+    .explore-btn {
+      display: inline-block;
+      background-color: #ed4d9d;
+      color: white;
+      padding: 6px 14px;
+      font-size: 13px;
+      border: none;
+      border-radius: 20px;
+      margin-top: 15px;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    .btn-center {
+      display: flex;
+      justify-content: center;
+      margin: 15px 0 25px;
+    }
+
+    .bridal-section {
+      background-color: #b6745f;
+      padding: 18px;
+    }
+
+    .bridal-section h3 {
+      font-size: 15px;
+      font-weight: bold;
+      color: black;
+      margin-bottom: 6px;
+      text-align: center;
+      text-decoration: underline;
+    }
+
+    .bridal-section small {
+      display: block;
+      text-align: center;
+      font-size: 12px;
+      color: white;
+      margin-bottom: 10px;
+    }
+
+    .bridal-box {
+      display: flex;
+      gap: 12px;
+      margin-top: 10px;
+    }
+
+    .bridal-box img {
+      width: 130px;
+      height: 180px;
+      border-radius: 6px;
+    }
+
+    .bridal-text {
+      font-size: 12px;
+      color: white;
+      text-align: justify;
+    }
+
+    .bridal-text h4 {
+      font-size: 13px;
+      font-weight: bold;
+      margin-bottom: 6px;
+      color: black;
+    }
+    .img-box {
+  position: relative;
+  cursor: pointer;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.img-box img {
+  width: 100%;
+  display: block;
+  border-radius: 8px;
+}
+
+.overlay-text {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(0, 0, 0, 0.7);
+  color: white;
+  padding: 6px;
+  font-size: 12px;
+  text-align: center;
+  display: none;
+  border-bottom-left-radius: 8px;
+  border-bottom-right-radius: 8px;
+}
+
+
+    .gallery-heading {
+      text-align: center;
+      font-size: 12.5px;
+      font-weight: bold;
+      color: black;
+      margin: 20px 0 10px;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      padding: 0 20px;
+      margin-bottom: 20px;
+    }
+
+    .gallery-grid img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 8px;
+      display: block;
+    }
+
+    .gallery-whitebox {
+      background-color: white;
+      padding: 18px 20px 10px;
+      border-radius: 6px;
+      margin: 10px 20px 0;
+    }
+
+    .explore-btn.centered {
+      display: inline-block;
+      background-color: #ed4d9d;
+      color: white;
+      padding: 6px 14px;
+      font-size: 13px;
+      border: none;
+      border-radius: 20px;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    .testimonial-section {
+      background-color: #49114d;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      padding: 25px 20px;
+      font-size: 11.5px;
+      gap: 20px;
+    }
+
+    .testimonial-box {
+      width: 50%;
+    }
+
+    .testimonial-box h4 {
+      text-align: center;
+      font-size: 13px;
+      font-weight: bold;
+      margin-bottom: 8px;
+    }
+
+    .testimonial-box p {
+      text-align: justify;
+      line-height: 1.5;
+    }
+    .faq-section {
+    background-color: #b6745f;
+    color: white;
+    padding: 20px;
+    font-size: 12.5px;
+    line-height: 1.6;
+    font-family: 'Segoe UI', sans-serif;
+  }
+
+  .faq-section h3 {
+    font-size: 13.5px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: white;
+  }
+
+  .faq-section p {
+    margin-bottom: 15px;
+    text-align: justify;
+  }
+
+  .faq-section strong {
+    color: white;
+  }
+  .footer {
+    background-color: black;
+    color: white;
+    padding: 30px 20px 10px;
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 13px;
+  }
+
+  .footer-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 25px;
+  }
+
+  .footer h4 {
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 10px;
+  }
+
+  .footer a {
+    color: white;
+    text-decoration: none;
+    display: block;
+    margin-bottom: 6px;
+    font-size: 13px;
+  }
+
+  .footer a:hover {
+    text-decoration: underline;
+  }
+
+  .footer .social-section {
+    text-align: center;
+    margin-top: 10px;
+  }
+
+  .footer .social-section h4 {
+    font-size: 14px;
+    margin-bottom: 10px;
+  }
+
+  .footer .social-icons a {
+    display: inline-block;
+    margin: 0 8px;
+  }
+
+  .footer .social-icons img {
+    width: 22px;
+    height: 22px;
+  }
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="logo"><span>H</span>ema <span>M</span>akeover</div>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="#" id="service-link">Service</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="search-box">
+        <input type="text" placeholder="Search" />
+      </div>
+    </div>
+    
+
+    <div class="top-image">
+      <img src="images.html/20.jpg" alt="Makeup Banner" />
+    </div>
+
+    <div class="title-bar">
+      <div class="logo-title"><span><i>H</i></span>ema<span><i> M</i></span>akeover</div>
+      Best bridal makeup artist from Chennai
+    </div>
+
+    <div class="about-section">
+      <div class="heading"><i>Hema Makeover</i></div>
+      Is a versatile bridal makeup artist & makeup educator having 10 years of experience And it is the most sought-after bridal Indian makeup artist based out of Chennai, having 10 years of experience. She generally travels to wedding location for bridal makeup but also has a makeup studio at Oragadam. She travels across India for destination wedding makeup.
+      <br/>
+      <div class="btn-center">
+      <a href="#" class="explore-btn">Explore More</a>
+    </div>
+    </div>
+
+    <div class="bridal-section">
+      <h3>Best Bridal Makeup Artist in Chennai</h3>
+      <small>Looking for a bridal makeup artist in Chennai?</small>
+      <div class="bridal-box">
+        <img src="images.html/6.jpg" alt="Bridal Artist" />
+        <div class="bridal-text">
+          <h4>Indian bridal Makeup Artist</h4>
+          Are you looking for a Best Bridal Makeup Artist inChennai or anywhere in India for your wedding functions like Engagement, Vidhi, Reception, Haldi, Cocktail party or any other? Do you want every look to be different than others but still want to look the best version of you? Hema Makeover is a Top Makeup Artist in India with 10 years experience. She is most sought-after destination best wedding/Bridal Makeup artist in India.
+        </div>
+      </div>
+      <div class="btn-center">
+      <a href="#" class="explore-btn">Explore More</a>
+    </div>
+    </div>
+  
+  <!-- Gallery Part 1 (directly on brown background) -->
+<div class="gallery-grid">
+  <div class="img-box">
+    <img src="images.html/14.jpg" alt="">
+    <div class="overlay-text">Indian Bridal Makeup</div>
+  </div>
+  <div class="img-box">
+    <img src="images.html/15.jpg" alt="">
+    <div class="overlay-text">Indian Christian Makeup</div>
+  </div>
+  <div class="img-box">
+    <img src="images.html/13.jpg" alt="">
+    <div class="overlay-text">Engagement Makeup</div>
+  </div>
+  <div class="img-box">
+    <img src="images.html/8.jpg" alt="">
+    <div class="overlay-text">Indian Bridal Makeup</div>
+  </div>
+</div>
+
+<div class="gallery-grid">
+  <div class="img-box">
+    <img src="images.html/7.jpg" alt="">
+    <div class="overlay-text">Reception Look Makeup</div>
+  </div>
+  <div class="img-box">
+    <img src="images.html/5.jpg" alt="">
+    <div class="overlay-text">Indian Bridal Makeup</div>
+  </div>
+  <div class="img-box">
+    <img src="images.html/17.jpg" alt="">
+    <div class="overlay-text">Kerala Bridal Makeup</div>
+  </div>
+  <div class="img-box">
+    <img src="images.html/4.jpg" alt="">
+    <div class="overlay-text">Party Look Makeup</div>
+  </div>
+</div>
+
+
+<!-- Gallery Heading -->
+<div class="gallery-heading">Gallery</div>
+
+<!-- Gallery White Box Section -->
+<div class="gallery-whitebox">
+  <div class="gallery-grid">
+    <img src="images.html/25.jpg" alt="">
+    <img src="images.html/10.jpg" alt="">
+    <img src="images.html/26.jpg" alt="">
+    <img src="images.html/23.jpg" alt="">
+  </div>
+  <div class="gallery-grid">
+    <img src="images.html/18.jpg" alt="">
+    <img src="images.html/29.jpg" alt="">
+    <img src="images.html/19.jpg" alt="">
+    <img src="images.html/16.jpg" alt="">
+  </div>
+  <div class="btn-center">
+    <a href="#" class="explore-btn centered">Explore More</a>
+  </div>
+</div>
+
+<!-- Testimonials -->
+<div class="testimonial-section">
+  <div class="testimonial-box">
+    <h4>Kavitha Says</h4>
+    <p>I recently had my wedding makeup done by Hema Couture, and I couldn’t be happier! She created a beautiful, natural-looking glow that lasted all day and night. She truly understands skin tones and personal preferences. So soft and clean finish look. Thank you!</p>
+  </div>
+  <div class="testimonial-box">
+    <h4>Parvathi Says</h4>
+    <p>Hema was incredibly professional and easy to work with. She made me relaxed and comfortable through the process. I really appreciate her ability to attend to my preference and challenges with patience. Highly recommended!</p>
+  </div>
+</div>
+<div class="faq-section">
+  <h3>FAQs</h3>
+
+  <p><strong>1. Does Hema Makeover offer Makeup Trial ?</strong><br>
+    hema makeover does not offer a makeup trial and reasons are ;<br>
+    hema makeover is an experienced bridal makeup artist and has been doing bridal makeup since 10 years. she has an experience of all skin types, skin problems, skin textures and other common problems makeup artists usually face. so be rest assured.
+  </p>
+
+  <p><strong>2. Does Hema Herself do makeup ?</strong><br>
+    yes, hema herself does a bridal makeup. she has a team to help her in hairstyle preparations and saree draping, but makeup and hairstyling is exclusively done by hema only.
+  </p>
+
+  <p><strong>3. What are things covered in bridal package ?</strong><br>
+    take a look at <a href="https://tejaswinimakeupartist.com/bridal-makeup-packages-in-pune-mumbai/"><u>bridal packages</u></a> offered by hema makeover.
+  </p>
+
+  <p><strong>4. Does Hema makeover travel for makeup ?</strong><br>
+    yes, hema makeover is frequently hired for destination wedding makeup. she also travels within chennai city for bridal makeup. she has a makeup studio at oragadam chennai.
+  </p>
+
+  <p><strong>5. What is booking procedure ?</strong><br>
+    you should share your wedding date, time and venue. you can book date and time with hema makeover by paying 80% of it in advance. once your date is booked, you will get a confirmation receipt on your email id. team hema makeover follows up with you for next discussion meeting after the booking.
+  </p>
+</div>
+  
+  <div class="footer">
+  <div class="footer-grid">
+    <div>
+      <h4>Quick Links</h4>
+      <a href="#">Contact Us</a>
+      <a href="#">FAQ s</a>
+      <a href="#">Privacy Policy</a>
+    </div>
+    <div>
+      <h4>Service</h4>
+      <a href="#">Engagement Makeup</a>
+      <a href="#">Bridal Makeup</a>
+      <a href="#">Party Makeup</a>
+    </div>
+    <div>
+      <h4>Explore</h4>
+      <a href="#">About Us</a>
+      <a href="#">Gallery</a>
+    </div>
+    <div>
+      <h4>Get in Touch with us</h4>
+      <p>Reach us :</p>
+      <a href="mailto:support@hemamakeover.com">support@hemamakeover.com</a>
+    </div>
+  </div>
+
+  <div class="social-section">
+    <h4>Connect With Us</h4>
+    <div class="social-icons">
+      <a href="#"><img src="images.html/facebook icon.png" alt="Facebook" width="30px"></a>
+      <a href="#"><img src="images.html/youtube.jpg" alt="YouTube" width="30px"></a>
+      <a href="#"><img src="images.html/instagram.jpeg" alt="Instagram" width="30px"></a>
+    </div>
+  </div>
+</div>
+<!-- Service Popup -->
+    <div id="service-popup" class="popup hidden">
+  <ul>
+    <li><a href="allpackages.html">All Packages</a></li>
+    <li><a href="bridal.html">Bridal Makeup</a></li>
+    <li><a href="engagement.html">Engagement Makeup</a></li>
+    <li><a href="party.html">Party Makeup</a></li>
+  </ul>
+</div>
+</div>
+<script>
+  const serviceLink = document.getElementById('service-link');
+  const popup = document.getElementById('service-popup');
+
+  serviceLink.addEventListener('click', function (e) {
+    e.preventDefault();
+    popup.classList.toggle('hidden');
+  });
+
+  // Hide popup if user clicks outside of it
+  window.addEventListener('click', function (e) {
+    if (!popup.contains(e.target) && e.target !== serviceLink) {
+      popup.classList.add('hidden');
+    }
+  });
+</script>
+<script>
+  const imgBoxes = document.querySelectorAll('.img-box');
+
+  imgBoxes.forEach(box => {
+    box.addEventListener('click', () => {
+      const text = box.querySelector('.overlay-text');
+      const isVisible = text.style.display === 'block';
+
+      // Hide all other overlays first
+      document.querySelectorAll('.overlay-text').forEach(el => el.style.display = 'none');
+
+      // Toggle current
+      text.style.display = isVisible ? 'none' : 'block';
+    });
+  });
+</script>
+
+
+</body>
+</html>

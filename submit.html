@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Booking Form</title>
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background-color: black;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.form-container {
+  background-color: #a86852;
+  padding: 40px;
+  border-radius: 10px;
+  width: 450px;
+  text-align: center;
+}
+
+.logo {
+  color: white;
+  font-size: 24px;
+  margin-bottom: 30px;
+}
+
+.logo span {
+  font-size: 20px;
+  font-weight: bold;
+  color: #00e4ff;
+}
+
+.input-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.input-grid input {
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background-color: #f0d5cb;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  position: relative;
+  top: 0;
+}
+
+/* Default placeholder */
+.input-grid input::placeholder {
+  color: #555;
+  transition: color 0.3s ease;
+}
+
+/* On focus: input box moves slightly down, background darkens, placeholder turns yellow */
+.input-grid input:focus {
+  padding-top: 12px; /* pushes text down slightly */
+  background-color: #eac3b4;
+  top: 2px; /* move entire box slightly downward */
+  outline: none;
+}
+
+.input-grid input:focus::placeholder {
+  color: #ffff88;
+}
+
+.submit-btn {
+  margin-top: 20px;
+}
+
+.submit-btn button {
+  background-color: #960a60;
+  color: white;
+  padding: 8px 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.submit-btn button:hover {
+  background-color: #c1208c;
+}
+a{
+  text-decoration: none;
+  color:white;
+}
+</style>
+</head>
+<body>
+  <div class="form-container">
+    <div class="form-box">
+      <h2 class="logo"><span><i>H</i></span>ema<span><i>M</i></span>akeover</h2>
+      <form>
+        <div class="input-grid">
+          <input type="text" placeholder="Name" />
+          <input type="text" placeholder="Phone" />
+          <input type="text" placeholder="Event" />
+          <input type="text" placeholder="Venue" />
+          <input type="date" />
+          <input type="time" />
+        </div>
+        <div class="submit-btn">
+          <button type="submit"><a href="success.html">Submit</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</body>
+</html>
